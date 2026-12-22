@@ -11,7 +11,13 @@ Genie Code CLI runs locally in your terminal and is tuned for data and AI work o
 ## Get started
 1. Install Genie Code CLI with the command for your operating system.
 
-   ### macOS and Linux
+   ### macOS
+   Run in terminal:
+   ```sh
+   brew install databricks/tap/genie
+   ```
+
+   ### Linux, or macOS without Homebrew
    Run in terminal:
    ```sh
    curl -fsSL https://github.com/databricks/genie-code-cli/releases/latest/download/install.sh | bash
